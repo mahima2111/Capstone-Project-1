@@ -8,7 +8,7 @@ Capstone project by Mahima J. Patel. predictive_maintenance.csv (dataset), noteb
 - `model.pkl` — ready-trained model, the app works immediately
 - `train_model.py` — retrains `model.pkl` from the dataset (same method as the notebook)
 - `requirements.txt` — Python libraries needed
-- Notebook (.ipynb) and MDD report (.docx) for submission/viva
+- Notebook (.ipynb) and MDD report (.docx) for submission
 
 ## Run on your laptop (VS Code, Windows)
 1. Install **Python** (python.org, tick "Add Python to PATH") and **VS Code** (code.visualstudio.com) if not already installed.
